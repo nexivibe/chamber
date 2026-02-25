@@ -28,3 +28,6 @@ Thumbs.db
 
 # Chamber runtime
 .chamber/
+
+# Release artifacts
+release/
